@@ -9,17 +9,17 @@ Programmer👨🏻‍💻 at [WOW inc.](https://www.w0w.co.jp/)
 |:---:|---|---|---|
 | 2025 | [What If? BOSAI: The Next Disaster「そのとき、どうする？展」](https://www.w0w.co.jp/en/works/bousai) | Technical Director<br>Programmer | [Webアプリケーション](https://bosai.2121designsight.jp/)の設計・開発<br>来場者の投稿を集めてビジュアライズ映像にするシステムの設計・開発<br>ステッカー印刷システムの設計・開発 |
 | 2025 | [Expo 2025 大阪・関西万博 パナソニックグループパビリオン「ノモの国」](https://www.w0w.co.jp/en/works/expo_panasonic) | Programmer | リアルタイム映像部分の開発 |
-| 2025 | [Shukusai Ryokusai: Virtual Sparrow Festival](https://www.w0w.co.jp/en/works/shukusairyokusai) | Programmer | 仙台・すずめ踊りのモーションキャプチャーを使ったCGインスタレーション |
+| 2025 | [Shukusai Ryokusai: Virtual Sparrow Festival](https://www.w0w.co.jp/en/works/shukusairyokusai) | Programmer | 仙台・すずめ踊りのモーションキャプチャーを使ったCGインスタレーションの保守 |
 | 2024 | [JERA museum HEKINAN](https://www.w0w.co.jp/en/works/jera) | Programmer | 常設展示 ZONE 04<br>スコープ什器を使った施設周辺に生息する鳥を紹介する体験コンテンツの制作 |
 | 2024 | [KOKUYO Communication Monitor](https://www.w0w.co.jp/en/works/kokuyo_communication_monitor) | Technical Director<br>Programmer | チャットツールなどの情報を集めてビジュアライズ映像にするシステムの設計・開発 |
-| 2024 | [AIR HUB TOKYO「Clean Air Vision」](https://www.w0w.co.jp/en/works/air_hub_tokyo) | Programmer | 空気の質や気流を見える化するサイネージ、空調制御タブレットアプリ |
+| 2024 | [AIR HUB TOKYO「Clean Air Vision」](https://www.w0w.co.jp/en/works/air_hub_tokyo) | Programmer | 空気の質や気流を見える化するサイネージ、空調制御タブレットアプリのシステムの設計・開発 |
 | 2024 | [Zuika's Seasonal Timepiece](https://www.w0w.co.jp/en/works/zuika) | Programmer | 一部の文様の映像を制作 |
 | 2024 | [Polymorphism of Information「情報の多態性」](https://www.w0w.co.jp/en/works/polymorphism_of_information) | Programmer | ビジュアライズ映像アプリの開発 |
 | 2024 | [CITIZEN 2024 新製品発表会／オンラインプレゼンテーション](https://www.w0w.co.jp/en/works/citizen2024_presentation) | Engineer (Unreal Engine) | In-Camera VFX　リアルタイム映像部分の開発 |
 | 2023 | [CITIZEN 2023 新製品発表会](https://www.w0w.co.jp/en/works/citizen2023_productaccnouncement) | Engineer (Unreal Engine) | In-Camera VFX　リアルタイム映像部分の開発 |
-| 2022 | [祝彩風祭 Festival Cornucopia](https://www.w0w.co.jp/en/works/shukusaikazematsuri) | Programmer | 東北の祝祭をテーマにした映像インスタレーション |
-| 2022 | [TEIEN](https://www.w0w.co.jp/en/works/ofhotel_teien) | Programmer | 東北の自然をテーマにした映像インスタレーション |
-| 2021 | [The Shape of Prayer「祈りのカタチ」](https://www.w0w.co.jp/en/works/inorinokatachi) | Director<br>Programmer | “MONYOU”の映像作品の設計・開発 |
+| 2022 | [祝彩風祭 Festival Cornucopia](https://www.w0w.co.jp/en/works/shukusaikazematsuri) | Programmer | 東北の祝祭をテーマにした映像インスタレーションの制作 |
+| 2022 | [TEIEN](https://www.w0w.co.jp/en/works/ofhotel_teien) | Programmer | 東北の自然をテーマにした映像インスタレーションの開発 |
+| 2021 | [いのりのかたち](https://www.w0w.co.jp/en/works/inorinokatachi) | Director<br>Programmer | “MONYOU”の映像作品の設計・開発 |
 | - | [ハイキュー!! オン ザ コート](https://www.w0w.co.jp/en/works/haikyu) | Technical Director<br>Programmer | ジャンプ・スパイク・レシーブの3種類の体験型ブースの映像システム<br>来場者特典の配布システムの設計・開発 |
 | - | [BAKERU (鶏舞コンテンツ)](https://bakeru.jp/project/222/) | Programmer | 郷土芸能「鶏舞」をモチーフにした体験コンテンツの開発 |
 | - | [BAKERU (ハララキコンテンツ)](https://bakeru.jp/project/314/) | Programmer | アイヌ文化の古式舞踊をモチーフにした体験コンテンツの開発 |
