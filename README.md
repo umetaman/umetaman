@@ -1,9 +1,9 @@
 ## Yuya Umeta / umetaman
 
-Programmer at [WOW inc.](https://www.w0w.co.jp/)
+Programmer👨🏻‍💻 at [WOW inc.](https://www.w0w.co.jp/)
 インタラクティブな映像インスタレーション、体験型展示、ゲームエンジンを使った映像制作、データビジュアライゼーションなどの制作にかかわっています。
 
-### 👨🏻‍💻 主な実績（WOW inc.）
+### 主な実績（WOW inc. 2020~）
 
 | 年 | プロジェクト名 | 担当 | 内容 |
 |:---:|---|---|---|
@@ -49,7 +49,7 @@ Programmer at [WOW inc.](https://www.w0w.co.jp/)
 | [**GpuVideo_UE4**](https://github.com/umetaman/GpuVideo_UE4) | Unreal Engine 4 | GPUで高速にフレームを展開できるライブラリ |
 
 ### ✨ Tech/Skills
-Unity, C# / Unreal Engine / C++ / HTML, CSS, JavaScript / Native Plugin (Windows, macOS) / Interactive Installation / PHP, PostgreSQL, MySQL / Firebase, Cloudflare
+Unity, C# / Unreal Engine / C++ / HTML, CSS, JavaScript(Vue, React) / Native Plugin (Windows, macOS) / Interactive Installation / PHP, PostgreSQL, MySQL / Firebase, Cloudflare
 - リアルタイム映像に限らず、フロントエンド・バックエンドを問わず、幅広いシステムの設計から実装までを一貫して担当します。
 
 ![](https://github-readme-stats.vercel.app/api/top-langs?username=umetaman&show_icons=true&locale=en&layout=compact)
