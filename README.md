@@ -62,8 +62,8 @@ Programmer👨🏻‍💻 at [WOW inc.](https://www.w0w.co.jp/)
 | [**UnityImageClipboard**](https://github.com/umetaman/UnityImageClipboard) | Unity, C#, C++, Objective-C | クリップボードの画像を読み込むネイティブプラグイン（Windows / macOS、Editorと実行時の両方に対応） |
 | [**WOW.DI**](https://github.com/wowdevjp/WOW.DI) | Unity. C# | Vue.jsのprovide/injectに着想を得たDIライブラリ。GameObjectの階層に沿ったスコープ、`[Inject]`属性、Prefab生成時のインジェクションに対応 |
 | [**WOW.Networking**](https://github.com/wowdevjp/WOW.Networking) | Unity, C# | MonoBehaviour上で動くHTTPサーバーと、メインスレッド／スレッドプール切り替えヘルパー |
-| [**apng-renderer**](https://github.com/umetaman/apng-renderer) | JavaScript | APNGを読み込んで、指定フレームをCanvasに描画するライブラリ |
-| [**bplist-reader-js**](https://github.com/umetaman/bplist-reader-js) | JavaScript | Appleのバイナリplist（.plist）を読むライブラリ |
+| [**apng-renderer**](https://github.com/umetaman/apng-renderer) | TypeScript | APNGを読み込んで、指定フレームをCanvasに描画するライブラリ |
+| [**bplist-reader-js**](https://github.com/umetaman/bplist-reader-js) | TypeScript | Appleのバイナリplist（.plist）を読むライブラリ |
 | [**GpuVideo_UE4**](https://github.com/umetaman/GpuVideo_UE4) | Unreal Engine 4 | GPUで高速にフレームを展開できるライブラリ |
 
 ※ 主要機能の設計・実装にあたっては生成AIを使用していないもの
