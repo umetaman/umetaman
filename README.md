@@ -3,7 +3,7 @@
 Programmer👨🏻‍💻 at [WOW inc.](https://www.w0w.co.jp/)
 インタラクティブな映像インスタレーション、体験型展示、ゲームエンジンを使った映像制作、データビジュアライゼーションなどの制作にかかわっています。
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=umetaman&layout=compact)
+![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=umetaman&layout=compact&theme=tokyonight)
 
 ### 主な実績（WOW inc. 2020~）
 
@@ -51,8 +51,20 @@ Programmer👨🏻‍💻 at [WOW inc.](https://www.w0w.co.jp/)
 | [**bplist-reader-js**](https://github.com/umetaman/bplist-reader-js) | JavaScript | Appleのバイナリplist（.plist）を読むライブラリ |
 | [**GpuVideo_UE4**](https://github.com/umetaman/GpuVideo_UE4) | Unreal Engine 4 | GPUで高速にフレームを展開できるライブラリ |
 
+※ 主要機能の設計・実装にあたっては生成AIを使用していないもの
+
 ### ✨ Tech/Skills
-Unity, C# / Unreal Engine / C++ / HTML, CSS, JavaScript(Vue, React) / Native Plugin (Windows, macOS) / Interactive Installation / PHP, PostgreSQL, MySQL / Firebase, Cloudflare
-- リアルタイム映像に限らず、フロントエンド・バックエンドを問わず、幅広いシステムの設計から実装までを一貫して担当します。
+Unity, C# / Unreal Engine / C++ / HTML, CSS, TypeScript (Vue, React) / Native Plugin (Windows, macOS) / Interactive Installation / PHP, PostgreSQL, MySQL / Firebase, Cloudflare
+
+| 領域 | スタック |
+|---|---|
+| リアルタイム, ゲームエンジン | Unity, Unreal Engine |
+| アプリケーション開発 | C# |
+| ネイティブプラグイン開発 | Windows, macOS, C++ |
+| バックエンド | PHP, PostgreSQL, MySQL, Node.js |
+| フロントエンド | HTML, CSS, TypeScript, Vue, React |
+| クラウド | Firebase, Cloudflare |
+
+- リアルタイム映像に限らず、幅広いシステムのフロントエンド・バックエンドの設計から実装まで一貫して担当します。
 
 ![](https://github-readme-stats.vercel.app/api/top-langs?username=umetaman&show_icons=true&locale=en&layout=compact)
