@@ -3,6 +3,8 @@
 Programmer👨🏻‍💻 at [WOW inc.](https://www.w0w.co.jp/)
 インタラクティブな映像インスタレーション、体験型展示、ゲームエンジンを使った映像制作、データビジュアライゼーションなどの制作にかかわっています。
 
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=umetaman&layout=compact)
+
 ### 主な実績（WOW inc. 2020~）
 
 | 年 | プロジェクト名 | 担当 | 内容 |
@@ -32,7 +34,8 @@ Programmer👨🏻‍💻 at [WOW inc.](https://www.w0w.co.jp/)
 
 | 年 | タイトル | プロジェクト |
 |:---:|---|---|
-| 2025 | CGWORLD掲載：[目に見えない気流・空気質を可視化したデジタルサイネージ プログラマーによるUnity Industry 活用事例](https://cgworld.jp/special-feature/2512-wow-unity-industry.html) | AIR HUB TOKYO |
+| 2025 | CGWORLD掲載 : [目に見えない気流・空気質を可視化したデジタルサイネージ プログラマーによるUnity Industry 活用事例](https://cgworld.jp/special-feature/2512-wow-unity-industry.html) | AIR HUB TOKYO |
+| 2024 | [仙台IT : Tの枠を越え、ワクワクを生み出すクリエイター集団。ビジュアルデザインスタジオWOWに聞く、仙台・東北を舞台にしたITの楽しみ方。](https://sendai-inc.com/people/from-sendai-to-wow-inc-sendai-office/) | |
 | 2023 | [グッドデザイン賞](https://www.g-mark.org/gallery/winners/14606?text=breakfast) | Breakfast |
 | 2023 | [Telly Awards Gold（Immersive, Interactive & Mixed: General – Animation）](https://www.tellyawards.com/winners/2023/immersive-interactive-mixed/general-animation/festival-cornucopia/287658/) | 祝彩風祭 Festival Cornucopia |
 
