@@ -18,8 +18,6 @@ Programmer👨🏻‍💻 at [WOW inc.](https://www.w0w.co.jp/)
 
 - リアルタイム映像に限らず、幅広いシステムのフロントエンド・バックエンドの設計から実装まで一貫して担当します。
 
-![](https://github-readme-stats.vercel.app/api/top-langs?username=umetaman&show_icons=true&locale=en&layout=compact)
-
 ### 主な実績（WOW inc. 2020~）
 
 | 年 | プロジェクト名 | 担当 | 内容 |
