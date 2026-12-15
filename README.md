@@ -24,6 +24,8 @@ Programmer👨🏻‍💻 at [WOW inc.](https://www.w0w.co.jp/)
 
 | 年 | プロジェクト名 | 担当 | 内容 |
 |:---:|---|---|---|
+| 2026 | [ハイキュー!! オン ザ コート](https://www.w0w.co.jp/en/works/haikyu) | Technical Director<br>Programmer | ジャンプ・スパイク・レシーブの3種類の体験型ブースの映像システム<br>来場者特典の配布システムの設計・開発 |
+| 2025 | [Japan Mobility Show 2025 いすゞ / UDトラックス ブース](https://www.w0w.co.jp/en/works/jms2025_isuzu) | Technical Director | AIを使った画像・文章生成コンテンツのシステム設計・開発 |
 | 2025 | [What If? BOSAI: The Next Disaster「そのとき、どうする？展」](https://www.w0w.co.jp/en/works/bousai) | Technical Director<br>Programmer | [Webアプリケーション](https://bosai.2121designsight.jp/)の設計・開発<br>来場者の投稿を集めてビジュアライズ映像にするシステムの設計・開発<br>ステッカー印刷システムの設計・開発 |
 | 2025 | [Expo 2025 大阪・関西万博 パナソニックグループパビリオン「ノモの国」](https://www.w0w.co.jp/en/works/expo_panasonic) | Programmer | リアルタイム映像部分の開発 |
 | 2025 | [Shukusai Ryokusai: Virtual Sparrow Festival](https://www.w0w.co.jp/en/works/shukusairyokusai) | Programmer | 仙台・すずめ踊りのモーションキャプチャーを使ったCGインスタレーションの保守 |
@@ -37,7 +39,6 @@ Programmer👨🏻‍💻 at [WOW inc.](https://www.w0w.co.jp/)
 | 2022 | [祝彩風祭 Festival Cornucopia](https://www.w0w.co.jp/en/works/shukusaikazematsuri) | Programmer | 東北の祝祭をテーマにした映像インスタレーションの制作 |
 | 2022 | [TEIEN](https://www.w0w.co.jp/en/works/ofhotel_teien) | Programmer | 東北の自然をテーマにした映像インスタレーションの開発 |
 | 2021 | [いのりのかたち](https://www.w0w.co.jp/en/works/inorinokatachi) | Director<br>Programmer | “MONYOU”の映像作品の設計・開発 |
-| - | [ハイキュー!! オン ザ コート](https://www.w0w.co.jp/en/works/haikyu) | Technical Director<br>Programmer | ジャンプ・スパイク・レシーブの3種類の体験型ブースの映像システム<br>来場者特典の配布システムの設計・開発 |
 | - | [BAKERU (鶏舞コンテンツ)](https://bakeru.jp/project/222/) | Programmer | 郷土芸能「鶏舞」をモチーフにした体験コンテンツの開発 |
 | - | [BAKERU (ハララキコンテンツ)](https://bakeru.jp/project/314/) | Programmer | アイヌ文化の古式舞踊をモチーフにした体験コンテンツの開発 |
 
